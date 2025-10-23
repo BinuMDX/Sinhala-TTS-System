@@ -1,0 +1,23 @@
+# Core dependencies for Sinhala TTS
+pyttsx3>=2.90
+
+# Web interface framework
+streamlit>=1.28.0
+
+# Additional dependencies that might be needed on some systems
+# Uncomment if you encounter audio issues:
+# pyaudio>=0.2.11
+
+# For enhanced text processing (optional)
+# regex>=2023.0.0
+
+# Development dependencies (optional - for contributors)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# Note: tkinter is included with Python standard library
+# On some Linux systems, you might need to install it separately:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install tkinter
+# CentOS/RHEL: sudo yum install tkinter
